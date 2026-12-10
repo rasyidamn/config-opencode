@@ -4,7 +4,7 @@ Global OpenCode configuration: six specialist agents, workflow commands, and glo
 
 ## Install (new machine)
 
-    git clone <this-repo> ~/project/config-opencode
+    git clone https://github.com/rasyidamn/config-opencode.git ~/project/config-opencode
     ~/project/config-opencode/install.sh   # symlinks ~/.config/opencode -> this repo
 
 ## Contents
