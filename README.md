@@ -4,8 +4,8 @@ Global OpenCode configuration: six specialist agents, workflow commands, and glo
 
 ## Install (new machine)
 
-    git clone https://github.com/rasyidamn/config-opencode.git ~/project/config-opencode
-    ~/project/config-opencode/install.sh   # symlinks ~/.config/opencode -> this repo
+    git clone https://github.com/rasyidamn/config-opencode.git ~/projects/config-opencode
+    ~/projects/config-opencode/install.sh   # symlinks ~/.config/opencode -> this repo
 
 Works on Linux and WSL. On WSL, clone inside the Linux home (not `/mnt/c`) and
 use opencode installed inside WSL (`curl -fsSL https://opencode.ai/install | bash`);
