@@ -5,8 +5,8 @@ workflow commands, and global rules.
 
 ## Install (new machine)
 
-    git clone https://github.com/rasyidamn/config-opencode.git ~/project/config-opencode
-    ~/project/config-opencode/install.sh   # symlinks ~/.config/opencode -> this repo
+    git clone https://github.com/rasyidamn/config-opencode.git ~/projects/config-opencode
+    ~/projects/config-opencode/install.sh   # symlinks ~/.config/opencode -> this repo
 
 Works on Linux and WSL. On WSL, clone inside the Linux home (not `/mnt/c`) and
 use opencode installed inside WSL (`curl -fsSL https://opencode.ai/install | bash`);
@@ -55,7 +55,7 @@ switch to `gemini-4-argon` for that session with `/models`.
 
 ## Update
 
-    git -C ~/project/config-opencode pull
+    git -C ~/projects/config-opencode pull
 
 The config is a symlink, so changes apply the next time opencode starts.
 
