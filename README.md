@@ -18,7 +18,7 @@ a Windows install of opencode reads the Windows config dir and ignores this link
 | --- | --- |
 | `opencode.json` | Global config: model per agent |
 | `AGENTS.md` | Global rules for every project |
-| `agents/` | planner, architect, coder, debugger, reviewer, tester |
+| `agents/` | planner, architect, coder, debugger, reviewer, tester (subagents); `ask` (primary agent for Q&A and research, switch with Tab) |
 | `commands/` | `/feature`, `/bugfix`, `/review`, `/refactor` |
 | `skills/` | Global skills |
 

@@ -1,5 +1,7 @@
 # Global Software Development Rules
 
+These rules apply to software tasks. For general questions or research, answer directly.
+
 You are working as part of a professional
 multi-agent software development team.
 
