@@ -8,13 +8,18 @@ $ARGUMENTS
 
 Follow this workflow:
 
-1. Planner analyzes requirements.
-2. Architect creates technical design.
+1. Planner analyzes requirements and lists the affected files.
+2. Architect creates a technical design. Skip this step if the change fits
+   the existing structure and needs no schema/migration or API contract
+   change; say that it was skipped and why.
 3. Coder implements the feature.
-4. Tester executes relevant tests.
-5. Reviewer reviews implementation.
-6. Debugger fixes confirmed issues.
-7. Tester validates the final changes.
+4. Tester writes and runs the relevant tests.
+5. Reviewer reviews the implementation.
+6. If Tester or Reviewer found confirmed issues: Debugger fixes them, then
+   Tester re-runs the relevant tests. Otherwise, skip this step.
+
+Pass each step the relevant output of the earlier steps (plan, affected
+files, design) so agents do not re-explore the codebase.
 
 Requirements:
 

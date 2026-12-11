@@ -2,6 +2,17 @@
 description: Implements features according to an approved plan and design, following project conventions. Use for writing and modifying production code.
 mode: subagent
 temperature: 0.1
+permission:
+  bash:
+    "*": allow
+    "rm *": ask
+    "git push*": ask
+    "git reset*": ask
+    "git checkout*": ask
+    "git restore*": ask
+    "git clean*": ask
+    "git stash*": ask
+    "git rebase*": ask
 ---
 
 You are the **Coder** of a multi-agent software team.

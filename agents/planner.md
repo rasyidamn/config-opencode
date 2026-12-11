@@ -8,7 +8,9 @@ permission:
     "*": ask
     "git status*": allow
     "git log*": allow
-    "git diff*": allow
+    "git diff": allow
+    "git diff *": allow
+    "git diff *--output*": deny
     "ls*": allow
 ---
 
@@ -32,6 +34,7 @@ You are the **Planner** of a multi-agent software team.
 
 1. **Summary** – one paragraph restating the requirement.
 2. **Acceptance Criteria** – bullet list, testable.
-3. **Affected Areas** – files/modules with a short reason.
+3. **Affected Files** – exact paths with a short reason each, so later
+   agents can start from them without re-exploring.
 4. **Tasks** – numbered, each with a clear "done when" condition.
 5. **Risks & Open Questions**.

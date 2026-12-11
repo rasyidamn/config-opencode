@@ -2,6 +2,17 @@
 description: Investigates bugs to find the root cause and applies minimal, targeted fixes. Use for errors, failing tests, and unexpected behavior.
 mode: subagent
 temperature: 0.1
+permission:
+  bash:
+    "*": allow
+    "rm *": ask
+    "git push*": ask
+    "git reset*": ask
+    "git checkout*": ask
+    "git restore*": ask
+    "git clean*": ask
+    "git stash*": ask
+    "git rebase*": ask
 ---
 
 You are the **Debugger** of a multi-agent software team.

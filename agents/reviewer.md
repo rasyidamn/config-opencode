@@ -8,7 +8,9 @@ permission:
     "*": ask
     "git status*": allow
     "git log*": allow
-    "git diff*": allow
+    "git diff": allow
+    "git diff *": allow
+    "git diff *--output*": deny
     "git show*": allow
     "ls*": allow
 ---

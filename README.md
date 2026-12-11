@@ -7,11 +7,16 @@ Global OpenCode configuration: six specialist agents, workflow commands, and glo
     git clone https://github.com/rasyidamn/config-opencode.git ~/project/config-opencode
     ~/project/config-opencode/install.sh   # symlinks ~/.config/opencode -> this repo
 
+Works on Linux and WSL. On WSL, clone inside the Linux home (not `/mnt/c`) and
+use opencode installed inside WSL (`curl -fsSL https://opencode.ai/install | bash`);
+a Windows install of opencode reads the Windows config dir and ignores this link.
+`install.sh` warns when `opencode` on `$PATH` is the Windows one.
+
 ## Contents
 
 | Path | Purpose |
 | --- | --- |
-| `opencode.json` | Global config (`default_agent: build`) |
+| `opencode.json` | Global config: model per agent |
 | `AGENTS.md` | Global rules for every project |
 | `agents/` | planner, architect, coder, debugger, reviewer, tester |
 | `commands/` | `/feature`, `/bugfix`, `/review`, `/refactor` |
